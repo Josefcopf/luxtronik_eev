@@ -11,7 +11,7 @@
         },
         "data_description": {
           "password": "Factory default is 999999.",
-          "entity_prefix": "Entities become sensor.<prefix>_eev_heating and sensor.<prefix>_eev_cooling."
+          "entity_prefix": "Start of the entity IDs, e.g. luxtronik gives sensor.luxtronik_eev_heating and sensor.luxtronik_eev_cooling."
         }
       }
     },
