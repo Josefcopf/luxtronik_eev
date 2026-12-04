@@ -34,5 +34,28 @@
         "name": "EEV cooling"
       }
     }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Luxtronik EEV options",
+        "data": {
+          "update_interval": "Update interval"
+        },
+        "data_description": {
+          "update_interval": "How often the EEV openings are read. Choose the same interval as in the Luxtronik integration so the charts line up. The controller web interface handles only a few connections, so shorter than 10 s is not offered."
+        }
+      }
+    }
+  },
+  "selector": {
+    "update_interval": {
+      "options": {
+        "10": "10 seconds",
+        "30": "30 seconds",
+        "60": "1 minute (default)",
+        "300": "5 minutes"
+      }
+    }
   }
 }

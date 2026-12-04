@@ -20,7 +20,10 @@ for the background.
 | `sensor.<prefix>_eev_heating` | EEV heating opening, % |
 | `sensor.<prefix>_eev_cooling` | EEV cooling opening, % (only if the controller shows it) |
 
-Values are refreshed once a minute.
+Values are refreshed once a minute by default. To change it, open Settings →
+Devices & services → Luxtronik EEV → **Configure** and pick 10 s, 30 s, 1 min
+or 5 min — ideally the same interval as the Luxtronik integration, so the charts
+line up.
 
 ## Installation
 
@@ -79,8 +82,10 @@ restartovat HA. Pak Nastavení → Zařízení a služby → **Přidat integraci
 *Luxtronik EEV*. IP adresa a předpona entit se předvyplní z integrace Luxtronik,
 heslo webového rozhraní je z výroby `999999`.
 
-Integrace do regulátoru nic nezapisuje, jen jednou za minutu čte hodnoty, které
-ukazuje jeho webové rozhraní.
+Integrace do regulátoru nic nezapisuje, jen čte hodnoty, které ukazuje jeho
+webové rozhraní, výchozí je jednou za minutu. Interval změníte v Nastavení →
+Zařízení a služby → Luxtronik EEV → **Konfigurovat** (10 s, 30 s, 1 min, 5 min);
+nejlépe stejně jako v integraci Luxtronik, aby grafy seděly.
 
 ## License
 

@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import asyncio
 from dataclasses import dataclass, field
+from datetime import timedelta
 import json
 import re
 from typing import Any
@@ -33,9 +34,10 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
 
 from .const import (
+    CONF_UPDATE_INTERVAL,
     DEFAULT_PASSWORD,
+    DEFAULT_UPDATE_INTERVAL,
     LOGGER,
-    UPDATE_INTERVAL,
     WEB_PORT,
     WEB_SUBPROTOCOL,
     WEB_TIMEOUT,
@@ -147,7 +149,7 @@ async def async_read_web_values(
 
 
 class LuxtronikEevCoordinator(DataUpdateCoordinator[LuxWebValues]):
-    """Polls the web interface once a minute."""
+    """Polls the web interface at the interval chosen in the options."""
 
     config_entry: ConfigEntry
 
@@ -157,7 +159,9 @@ class LuxtronikEevCoordinator(DataUpdateCoordinator[LuxWebValues]):
             LOGGER,
             config_entry=entry,
             name=f"Luxtronik EEV {entry.data[CONF_HOST]}",
-            update_interval=UPDATE_INTERVAL,
+            update_interval=timedelta(
+                seconds=entry.options.get(CONF_UPDATE_INTERVAL, DEFAULT_UPDATE_INTERVAL)
+            ),
         )
 
     async def _async_update_data(self) -> LuxWebValues:

@@ -34,5 +34,28 @@
         "name": "EEV chlazení"
       }
     }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Nastavení Luxtronik EEV",
+        "data": {
+          "update_interval": "Interval obnovy"
+        },
+        "data_description": {
+          "update_interval": "Jak často se čte otevření EEV. Zvolte stejný interval jako v integraci Luxtronik, aby grafy seděly. Webové rozhraní regulátoru zvládne jen pár spojení, proto kratší než 10 s není na výběr."
+        }
+      }
+    }
+  },
+  "selector": {
+    "update_interval": {
+      "options": {
+        "10": "10 sekund",
+        "30": "30 sekund",
+        "60": "1 minuta (výchozí)",
+        "300": "5 minut"
+      }
+    }
   }
 }

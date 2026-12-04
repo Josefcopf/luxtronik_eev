@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-from datetime import timedelta
 import logging
 from typing import Final
 
@@ -20,7 +19,11 @@ WEB_PORT: Final = 8214
 WEB_SUBPROTOCOL: Final = "Lux_WS"
 DEFAULT_PASSWORD: Final = "999999"
 WEB_TIMEOUT: Final = 10.0
-UPDATE_INTERVAL: Final = timedelta(seconds=60)
+CONF_UPDATE_INTERVAL: Final = "update_interval"
+# Seconds; the same choices as the main Luxtronik integration offers, so both
+# can poll at the same pace.
+UPDATE_INTERVAL_CHOICES: Final = (10, 30, 60, 300)
+DEFAULT_UPDATE_INTERVAL: Final = 60
 
 # Order of the "EEV" rows on the controller's Information page.
 EEV_KEYS: Final = ("eev_heating", "eev_cooling")

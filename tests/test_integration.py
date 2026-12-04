@@ -236,3 +236,50 @@ async def test_flow_refuses_while_the_patched_version_still_runs(
         )
     assert result["errors"] == {"base": "old_provider_running"}
     assert er.async_get(hass).async_get(entity_id).platform == "luxtronik2"
+
+
+async def _setup(hass: HomeAssistant, web_values, options=None) -> MockConfigEntry:
+    entry = MockConfigEntry(
+        domain=DOMAIN,
+        unique_id="192.168.68.53",
+        data={
+            CONF_HOST: "192.168.68.53",
+            CONF_PASSWORD: "999999",
+            CONF_ENTITY_PREFIX: PREFIX,
+        },
+        options=options or {},
+    )
+    entry.add_to_hass(hass)
+    with patch(READ, AsyncMock(return_value=web_values)):
+        assert await hass.config_entries.async_setup(entry.entry_id)
+        await hass.async_block_till_done()
+    return entry
+
+
+async def test_default_interval_is_one_minute(hass: HomeAssistant, web_values):
+    entry = await _setup(hass, web_values)
+    assert entry.runtime_data.update_interval.total_seconds() == 60
+
+
+async def test_stored_interval_is_used(hass: HomeAssistant, web_values):
+    entry = await _setup(hass, web_values, {"update_interval": 30})
+    assert entry.runtime_data.update_interval.total_seconds() == 30
+
+
+async def test_options_flow_changes_interval_and_reloads(
+    hass: HomeAssistant, web_values
+):
+    entry = await _setup(hass, web_values)
+    result = await hass.config_entries.options.async_init(entry.entry_id)
+    assert result["type"] is FlowResultType.FORM
+    defaults = {str(k): k.default() for k in result["data_schema"].schema}
+    assert defaults == {"update_interval": "60"}
+    with patch(READ, AsyncMock(return_value=web_values)):
+        result = await hass.config_entries.options.async_configure(
+            result["flow_id"], {"update_interval": "10"}
+        )
+        await hass.async_block_till_done()
+    assert result["type"] is FlowResultType.CREATE_ENTRY
+    assert entry.options == {"update_interval": 10}
+    assert entry.runtime_data.update_interval.total_seconds() == 10
+    assert hass.states.get(f"sensor.{PREFIX}_eev_heating").state == "18.9"
