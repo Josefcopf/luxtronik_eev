@@ -27,7 +27,7 @@ Values are refreshed once a minute.
 ### HACS (custom repository)
 
 1. HACS → ⋮ → **Custom repositories** → add
-   `https://github.com/GITHUB_USER/luxtronik_eev`, category **Integration**.
+   `https://github.com/Josefcopf/luxtronik_eev`, category **Integration**.
 2. Install **Luxtronik EEV** and restart Home Assistant.
 
 ### Manual
@@ -74,7 +74,7 @@ ventilů (EEV)** z webového rozhraní regulátoru Luxtronik 2.1. Běží vedle 
 integrace [Luxtronik](https://github.com/BenPru/luxtronik), která EEV nečte.
 
 **Instalace:** HACS → ⋮ → *Vlastní repozitáře* → přidat
-`https://github.com/GITHUB_USER/luxtronik_eev` jako *Integrace* → nainstalovat →
+`https://github.com/Josefcopf/luxtronik_eev` jako *Integrace* → nainstalovat →
 restartovat HA. Pak Nastavení → Zařízení a služby → **Přidat integraci** →
 *Luxtronik EEV*. IP adresa a předpona entit se předvyplní z integrace Luxtronik,
 heslo webového rozhraní je z výroby `999999`.
