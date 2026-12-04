@@ -1,0 +1,345 @@
+{
+ "navigation": {
+  "type": "Navigation",
+  "items": [
+   {
+    "items": [
+     {
+      "items": [],
+      "id": "0xb29c88",
+      "name": "Teploty",
+      "readOnly": false
+     },
+     {
+      "items": [],
+      "id": "0xb096a0",
+      "name": "Vstupy",
+      "readOnly": false
+     },
+     {
+      "items": [],
+      "id": "0xb0cc90",
+      "name": "Výstupy",
+      "readOnly": false
+     }
+    ],
+    "id": "0xb03198",
+    "name": "Informace",
+    "readOnly": false
+   },
+   {
+    "items": [
+     {
+      "items": [],
+      "id": "0xb26870",
+      "name": "Druh provozu",
+      "readOnly": false
+     },
+     {
+      "items": [],
+      "id": "0xb268a8",
+      "name": "Teploty",
+      "readOnly": false
+     },
+     {
+      "items": [],
+      "id": "0xabb5c0",
+      "name": "Nastavení systému",
+      "readOnly": false
+     }
+    ],
+    "id": "0xb05d28",
+    "name": "Nastavení",
+    "readOnly": false
+   }
+  ]
+ },
+ "content": {
+  "type": "Content",
+  "items": [
+   {
+    "name": "Teploty",
+    "items": [
+     {
+      "name": "Přívod",
+      "value": "33.2°C",
+      "id": "0xae84f4"
+     },
+     {
+      "name": "Zpátečka-skutečná",
+      "value": "29.1°C",
+      "id": "0xb4fabc"
+     },
+     {
+      "name": "Zpátečka-požadovaná",
+      "value": "29.4°C",
+      "id": "0xb091fc"
+     },
+     {
+      "name": "Horký plyn",
+      "value": "49.7°C",
+      "id": "0xae84ac"
+     },
+     {
+      "name": "Venkovní teplota",
+      "value": "0.5°C",
+      "id": "0xb0928c"
+     },
+     {
+      "name": "Průměrná venkovní t.",
+      "value": "4.4°C",
+      "id": "0xae85c4"
+     },
+     {
+      "name": "TUV-skutečná",
+      "value": "48.3°C",
+      "id": "0xae860c"
+     },
+     {
+      "name": "TUV-požadovaná",
+      "value": "50.0°C",
+      "id": "0xae868c"
+     },
+     {
+      "name": "Zdroj vstup",
+      "value": "1.4°C",
+      "id": "0xb082a4"
+     },
+     {
+      "name": "Mix1-skutečná",
+      "value": "33.2°C",
+      "id": "0xb093bc"
+     },
+     {
+      "name": "Mix1-požadovaná",
+      "value": "19.0°C",
+      "id": "0xb09404"
+     },
+     {
+      "name": "Max. teplota výstupu",
+      "value": "70.0°C",
+      "id": "0xb4fa2c"
+     },
+     {
+      "name": "Sání-kompresor",
+      "value": "5.0°C",
+      "id": "0xb02324"
+     },
+     {
+      "name": "Teplota oleje",
+      "value": "45.3°C",
+      "id": "0xb3bbec"
+     },
+     {
+      "name": "Přehřátí",
+      "value": "8.1 K",
+      "id": "0xb3bc34"
+     },
+     {
+      "name": "Cílené přehřátí",
+      "value": "8.0 K",
+      "id": "0xb3ed34"
+     },
+     {
+      "name": "TFL1",
+      "value": "30.2°C",
+      "id": "0xb29854"
+     },
+     {
+      "name": "TFL2",
+      "value": "31.2°C",
+      "id": "0xb2989c"
+     }
+    ],
+    "id": "0xb0831c"
+   },
+   {
+    "name": "Výstupy",
+    "items": [
+     {
+      "name": "Ventil odtávání",
+      "value": "Vypnuto",
+      "id": "0xb09cec"
+     },
+     {
+      "name": "BUP",
+      "value": "Vypnuto",
+      "id": "0xb34154"
+     },
+     {
+      "name": "Čerpadlo topení",
+      "value": "Zapnuto",
+      "id": "0xb341e4"
+     },
+     {
+      "name": "Mix1 otvírá",
+      "value": "Vypnuto",
+      "id": "0xb3422c"
+     },
+     {
+      "name": "Mix1 zavírá",
+      "value": "Zapnuto",
+      "id": "0xb34274"
+     },
+     {
+      "name": "Vent. - BOSUP",
+      "value": "Zapnuto",
+      "id": "0xb3410c"
+     },
+     {
+      "name": "Kompresor 1",
+      "value": "Zapnuto",
+      "id": "0xb3d0cc"
+     },
+     {
+      "name": "ZIP",
+      "value": "Vypnuto",
+      "id": "0xb3434c"
+     },
+     {
+      "name": "ZUP",
+      "value": "Zapnuto",
+      "id": "0xb0c5e4"
+     },
+     {
+      "name": "2Z1",
+      "value": "Vypnuto",
+      "id": "0xb3d114"
+     },
+     {
+      "name": "2Z2 - SP",
+      "value": "Vypnuto",
+      "id": "0xb3d15c"
+     },
+     {
+      "name": "AO 1",
+      "value": "10.00 V",
+      "id": "0xb0c8b4"
+     },
+     {
+      "name": "AO 2",
+      "value": "1.00 V",
+      "id": "0xb0c8fc"
+     },
+     {
+      "name": "Teplota oleje",
+      "value": "Vypnuto",
+      "id": "0xb340c4"
+     },
+     {
+      "name": "Čerpadlo topení",
+      "value": "30.6 %",
+      "id": "0xb04474"
+     },
+     {
+      "name": "Frekvence Pož. hodn.",
+      "value": "2100 RPM",
+      "id": "0xb04744"
+     },
+     {
+      "name": "Frekvence Aktuálně",
+      "value": "2109 RPM",
+      "id": "0xb047dc"
+     },
+     {
+      "name": "Otáčky ventilátoru",
+      "value": "448 RPM",
+      "id": "0xb1533c"
+     },
+     {
+      "name": "EEV topení",
+      "value": "18.9 %",
+      "id": "0xb15384"
+     },
+     {
+      "name": "EEV chlazení",
+      "value": "100.0 %",
+      "id": "0xb153cc"
+     }
+    ],
+    "id": "0xb3b904"
+   },
+   {
+    "name": "Status zařízení",
+    "items": [
+     {
+      "name": "Typ TČ",
+      "value": "LP5V",
+      "id": "0xb33974"
+     },
+     {
+      "name": "Typ TČ",
+      "value": "HDTc",
+      "id": "0xb339ac"
+     },
+     {
+      "name": "Kód hydrauliky",
+      "value": "000306312",
+      "id": "0xb339e4"
+     },
+     {
+      "name": "Softwarová verze",
+      "value": "V3.92.3",
+      "id": "0xb33a9c"
+     },
+     {
+      "name": "Revision",
+      "value": "3a381baa",
+      "id": "0xb33acc"
+     },
+     {
+      "name": "HZ/IO",
+      "value": "<div class='boardInfoLine'><span>  Revision:</span><span>afc3d751</span></div><div class='boardInfoLine'><span>  CPU:</span><span>3</span></div>",
+      "id": "0xb33afc"
+     },
+     {
+      "name": "Invertor",
+      "value": "<div class='boardInfoLine'><span>  SW Version:</span><span>52</span></div>",
+      "id": "0xb28014"
+     },
+     {
+      "name": "ASB",
+      "value": "<div class='boardInfoLine'><span>  Revision:</span><span>2d4258ef</span></div><div class='boardInfoLine'><span>  HW Revision:</span><span>13</span></div>",
+      "id": "0xb28174"
+     },
+     {
+      "name": "Ovládací jednotka",
+      "value": "<div class='boardInfoLine'><span>  HW Revision:</span><span>2003</span></div>",
+      "id": "0xb28334"
+     },
+     {
+      "name": "Bivalentní stupeň",
+      "value": "1",
+      "id": "0xb284a4"
+     },
+     {
+      "name": "Provozní stav",
+      "value": "Topení",
+      "id": "0xb284dc"
+     },
+     {
+      "name": "Výkon",
+      "value": "2.51 kW",
+      "id": "0xb28524"
+     },
+     {
+      "name": "Spotřebovaná energie",
+      "value": "0.54 kW",
+      "id": "0xb2856c"
+     },
+     {
+      "name": "Požad. odt.",
+      "value": "30.0%",
+      "id": "0xb28704"
+     },
+     {
+      "name": "Posl. odt.",
+      "value": "21.11.26 20:52",
+      "id": "0xb2873c"
+     }
+    ],
+    "id": "0xb08eac"
+   }
+  ]
+ }
+}

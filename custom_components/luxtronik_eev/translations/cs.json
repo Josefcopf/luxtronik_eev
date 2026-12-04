@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Luxtronik EEV",
+        "description": "Čte otevření expanzních ventilů z webového rozhraní regulátoru (port 8214). Adresa a předpona jsou předvyplněné z integrace Luxtronik.",
+        "data": {
+          "host": "IP adresa regulátoru",
+          "password": "Heslo webového rozhraní",
+          "entity_prefix": "Předpona ID entit"
+        },
+        "data_description": {
+          "password": "Výchozí z výroby je 999999.",
+          "entity_prefix": "Entity budou sensor.<předpona>_eev_heating a sensor.<předpona>_eev_cooling."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Webové rozhraní na portu 8214 není dostupné.",
+      "invalid_auth": "Regulátor nepřijal heslo.",
+      "no_eev": "Webové rozhraní neukazuje žádné hodnoty EEV.",
+      "old_provider_running": "Upravená integrace Luxtronik pořád poskytuje senzory EEV. Nejdřív přeinstalujte oficiální verzi a restartujte Home Assistant."
+    },
+    "abort": {
+      "already_configured": "Tento regulátor už je nastavený."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "eev_heating": {
+        "name": "EEV topení"
+      },
+      "eev_cooling": {
+        "name": "EEV chlazení"
+      }
+    }
+  }
+}

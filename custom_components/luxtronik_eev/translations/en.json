@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Luxtronik EEV",
+        "description": "Reads the expansion valve openings from the controller's web interface (port 8214). Host and prefix are prefilled from the Luxtronik integration.",
+        "data": {
+          "host": "Controller IP address",
+          "password": "Web interface password",
+          "entity_prefix": "Entity ID prefix"
+        },
+        "data_description": {
+          "password": "Factory default is 999999.",
+          "entity_prefix": "Entities become sensor.<prefix>_eev_heating and sensor.<prefix>_eev_cooling."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot reach the web interface on port 8214.",
+      "invalid_auth": "The controller did not accept the password.",
+      "no_eev": "The web interface shows no EEV values.",
+      "old_provider_running": "The patched Luxtronik integration still provides the EEV sensors. Reinstall the official version and restart Home Assistant first."
+    },
+    "abort": {
+      "already_configured": "This controller is already configured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "eev_heating": {
+        "name": "EEV heating"
+      },
+      "eev_cooling": {
+        "name": "EEV cooling"
+      }
+    }
+  }
+}

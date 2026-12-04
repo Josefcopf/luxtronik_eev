@@ -1,0 +1,12 @@
+{
+  "entity": {
+    "sensor": {
+      "eev_heating": {
+        "default": "mdi:valve"
+      },
+      "eev_cooling": {
+        "default": "mdi:valve"
+      }
+    }
+  }
+}
